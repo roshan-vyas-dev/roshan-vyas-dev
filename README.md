@@ -3,17 +3,31 @@
 
 <p align="center">
   Building full-stack web applications with MongoDB, Express.js, React, and Node.js.<br/>
-  Actively looking for opportunities as a Frontend / Full Stack Developer.<br/>
-  Reach me at <b>roshan.vyas.dev@gmail.com</b>
+  Open to Frontend / Full Stack Developer roles in Kerala.<br/>
+  <b>roshan.vyas.dev@gmail.com</b>
 </p>
 
 <br/>
 
 ## About
 
-I'm a B.Com graduate who transitioned into software development through hands-on MERN stack training, including a project-based internship at Luminar Technolab. I'm currently building independent projects — including a peer code review platform with AI-assisted feedback, and a real-time collaborative study tracker — to strengthen my full-stack skills.
+I'm a B.Com graduate who moved into software development through hands-on MERN stack training and a project-based internship at Luminar Technolab. I've built and deployed two full-stack applications, covering authentication, payments, admin dashboards, and AI integration.
 
-I'm comfortable across the stack: building responsive React interfaces, designing REST APIs with Express and Node, and structuring MongoDB schemas for real application data.
+<br/>
+
+## Projects
+
+### TurfBook — Online Turf Booking Platform
+A full-stack MERN application where users explore available turfs, check time slots, and book online. Includes JWT authentication, Razorpay (test mode) payments, booking management, and an admin dashboard for managing turfs and bookings.
+
+**Stack:** React, Node.js, Express, MongoDB, JWT, Tailwind CSS, Razorpay, Cloudinary
+**Links:** [Live Demo](https://turf-booking-app-gray.vercel.app/) · [Source Code](https://github.com/roshan-vyas-dev/turf-booking-app)
+
+### CodeBuddy — Peer Code Review Platform
+A full-stack MERN platform where developers share code snippets and receive peer reviews plus AI-powered feedback through the Groq SDK. Includes JWT authentication, protected routes, likes, comments, and a reputation system.
+
+**Stack:** React, Node.js, Express, MongoDB, JWT, Tailwind CSS, Groq SDK
+**Links:** [Live Demo](https://code-buddy-gules-eight.vercel.app) · [Source Code](https://github.com/roshan-vyas-dev/codeBuddy)
 
 <br/>
 
